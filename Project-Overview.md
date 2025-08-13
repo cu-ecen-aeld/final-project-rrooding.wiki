@@ -32,4 +32,4 @@ We request X additional repositories for application Y and Z.
 - rrooding
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/users/rrooding/projects/1/views/1
