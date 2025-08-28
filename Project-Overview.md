@@ -7,19 +7,19 @@ I want to create a barebones linux install that contains opensprinkler-pi to con
 I'm planning to use buildroot for this project
 
 # Hardware Platform
-I want this project to run on raspberry pi. I am sourcing the hardware myself.
+I want this project to run on Raspberry Pi 4. It also uses a Opensprinkler-pi board that connects to the Raspbery Pi. I am sourcing the hardware myself.
 
 # Open Source Projects Used
 This uses the unified firmware of OSPi: https://openthings.freshdesk.com/support/solutions/articles/5000631599-installing-and-updating-the-unified-firmware
 
 # Previously Discussed Content
-N/A
+I will be using my previously learned knowledge of Buildroot to configure this.
 
 # New Content
-N/A
+I may have to make adjustments to the Unified OpenSprinkler Pi firmware to be able to support running from a read-only partition and storing config from a specific USB drive.
 
 # Shared Material
-N/A
+I am not using any shared material.
 
 # Source Code Organization
 Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-rrooding
