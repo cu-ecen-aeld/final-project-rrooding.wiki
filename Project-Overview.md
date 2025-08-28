@@ -1,5 +1,5 @@
 # Overview
-I want to create a barebones linux install that contains opensprinkler-pi.
+I want to create a barebones linux install that contains opensprinkler-pi to control my garden's sprinkler system. I want the linux install to be fully read-only because I had issues with flash corruption earlier. opensprinkler-pi will be configured to read/write its config from a USB drive instead.
 
 ![diagram](https://github.com/cu-ecen-aeld/final-project-rrooding/blob/main/Diagram.png?raw=true)
 
