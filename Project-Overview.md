@@ -3,6 +3,9 @@ I want to create a barebones linux install that contains opensprinkler-pi to con
 
 ![diagram](https://github.com/cu-ecen-aeld/final-project-rrooding/blob/main/Diagram.png?raw=true)
 
+# Student Video Demos
+[rrooding](https://github.com/cu-ecen-aeld/final-project-rrooding/wiki/rrooding-Final-Project-Video)
+
 # Target Build System
 I'm planning to use buildroot for this project
 
